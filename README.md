@@ -34,6 +34,21 @@ WIF2026/
 El detalle de cada fuente, con su licencia, está en [`Data/Raw/readme.md`](Data/Raw/readme.md).
 
 > ⚠️ Los datos de `Data/Raw/Dummy` son **sintéticos o estimados** y solo sirven para la demo. No reflejan la producción ni los ingresos reales de ninguna instalación.
+## 📚 Aprende más en Microsoft Learn
+
+Para entender cada pieza de la demo:
+
+| Tema | Recurso |
+| --- | --- |
+| Fabric IQ | [¿Qué es Fabric IQ?](https://learn.microsoft.com/fabric/iq/overview?wt.mc_id=studentamb_637257) |
+| Ontología | [Qué es una ontología en Fabric IQ](https://learn.microsoft.com/fabric/iq/ontology/overview?wt.mc_id=studentamb_637257) |
+| Ontología | [Tutorial: crea tu primera ontología](https://learn.microsoft.com/fabric/iq/ontology/tutorial-0-introduction?wt.mc_id=studentamb_637257) |
+| Ontología | [Módulo: crear una ontología con Fabric IQ](https://learn.microsoft.com/training/modules/create-ontology-with-fabric-iq?wt.mc_id=studentamb_637257) |
+| Medallion | [Módulo: organizar un lakehouse con la arquitectura medallion](https://learn.microsoft.com/training/modules/describe-medallion-architecture?wt.mc_id=studentamb_637257) |
+| Fabric | [Ruta: introducción a Microsoft Fabric](https://learn.microsoft.com/training/paths/get-started-fabric?wt.mc_id=studentamb_637257) |
+| Power BI | [Ruta: usar DAX en modelos semánticos](https://learn.microsoft.com/training/paths/dax-power-bi?wt.mc_id=studentamb_637257) |
+
+<sub>Enlaces compartidos como Microsoft Learn Student Ambassador.</sub>
 
 ## Autoras
 
